@@ -1,10 +1,12 @@
 # 論文掲載に足るベンチマーク — 方針と実施手順
 
-**作成日:** 2026-08-28  
-**ブランチ:** `aied`  
+**作成日:** 2026-08-28（ヘッダ注記 2026-12-03）  
+**ブランチ:** 当初 `aied`；現行作業は `revise_reorg`  
 **配置:** `.cursor/plans/publication_grade_benchmark_protocol.md`
 
-本ドキュメントは、OrthoPaiR の性能を**査読付き論文で主張できる水準**まで評価するための方針と、実際の作業手順を定義する。方法論の背景は [orthology_benchmark_methods_2021_2026.md](./orthology_benchmark_methods_2021_2026.md)、改修文脈は [orthopair_superiority_and_evaluation_plan.md](./archive/orthopair_superiority_and_evaluation_plan.md) を参照。
+> **2026-12-03:** 主張マップ・endpoints・成功基準の **正は [`revision_master_plan.md`](./revision_master_plan.md)**。本書は手順・階層の倉庫。マイルストーン4で本書の endpoints を正本に合わせて書き直すまで、正本の二層評価（層 A／B）と決定ログを優先する。
+
+本ドキュメントは、OrthoPaiR の性能を**査読付き論文で主張できる水準**まで評価するための方針と、実際の作業手順を定義する。方法論の背景は [orthology_benchmark_methods_2021_2026.md](./orthology_benchmark_methods_2021_2026.md)、旧改修文脈は [archive/orthopair_superiority_and_evaluation_plan.md](./archive/orthopair_superiority_and_evaluation_plan.md)（非正本）。
 
 ---
 
