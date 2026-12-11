@@ -8,3 +8,15 @@ inst/doc
 inst/ortho.svg
 /sample_data
 *.html
+
+# Build products and local caches
+*.o
+*.so
+*.dll
+.Rcpp/
+checkpoints/
+
+# Editor, plans, and development leftovers
+.cursor/
+R/archive/
+R/dev/
