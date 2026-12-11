@@ -10,6 +10,19 @@ Rcpp::Rostream<true>&  Rcpp::Rcout = Rcpp::Rcpp_cout_get();
 Rcpp::Rostream<false>& Rcpp::Rcerr = Rcpp::Rcpp_cerr_get();
 #endif
 
+// cpp_em_max_cc_subg
+List cpp_em_max_cc_subg(CharacterVector vids, IntegerMatrix el, IntegerVector color);
+RcppExport SEXP _OrthoPaiR_cpp_em_max_cc_subg(SEXP vidsSEXP, SEXP elSEXP, SEXP colorSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< CharacterVector >::type vids(vidsSEXP);
+    Rcpp::traits::input_parameter< IntegerMatrix >::type el(elSEXP);
+    Rcpp::traits::input_parameter< IntegerVector >::type color(colorSEXP);
+    rcpp_result_gen = Rcpp::wrap(cpp_em_max_cc_subg(vids, el, color));
+    return rcpp_result_gen;
+END_RCPP
+}
 // normalize_blast_tsv_cpp
 void normalize_blast_tsv_cpp(std::string infile, std::string outfile, int genome_width, bool drop_self);
 RcppExport SEXP _OrthoPaiR_normalize_blast_tsv_cpp(SEXP infileSEXP, SEXP outfileSEXP, SEXP genome_widthSEXP, SEXP drop_selfSEXP) {
@@ -55,6 +68,7 @@ END_RCPP
 }
 
 static const R_CallMethodDef CallEntries[] = {
+    {"_OrthoPaiR_cpp_em_max_cc_subg", (DL_FUNC) &_OrthoPaiR_cpp_em_max_cc_subg, 3},
     {"_OrthoPaiR_normalize_blast_tsv_cpp", (DL_FUNC) &_OrthoPaiR_normalize_blast_tsv_cpp, 4},
     {"_OrthoPaiR_rbh_from_sorted_norm_cpp", (DL_FUNC) &_OrthoPaiR_rbh_from_sorted_norm_cpp, 2},
     {"_OrthoPaiR_rbh_shortest_path", (DL_FUNC) &_OrthoPaiR_rbh_shortest_path, 9},

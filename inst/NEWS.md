@@ -1,3 +1,8 @@
+Changes in version 0.7.9 (2026-12-11)
+
+- Add the repaired colorful-clique enumerator `cpp_em_max_cc_subg()` in `src/max_colorful_clique.cpp`, used by `reorgOrthopairs()`.
+- Copy Bron-Kerbosch candidate vertices before recursion so enumeration no longer iterates a shared `work_cand` buffer that recursive calls overwrite. This restores maximal colorful cliques that were previously omitted from reorg output.
+
 Changes in version 0.7.8 (2026-04-15)
 
 - Add `ortholog_source` argument to `getOrthoPair()`, `getOrphan()`, and `summaryOrthoPair()` to read pairwise tables from `orthopair/` or `reorg_out/pairwise/` and matching orphan files from `orphan/` or `reorg_orphan/` (default remains orthopair workflow).
